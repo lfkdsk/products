@@ -408,6 +408,19 @@ window.PRODUCTS = [
     link: "https://github.com/lfkdsk/webos-tv-keyboard",
     linkText: "GitHub",
   },
+  {
+    name: "OpenList TV",
+    mono: "Ol",
+    tagline: "在 Android 电视上常驻 OpenList 网盘服务器",
+    description:
+      "直接运行 OpenList（AList 的社区分支）官方发布的安卓服务器程序，开机自启、被杀后自动拉起 —— 借已授权的通知监听服务，绕过小米电视对前台服务和开机自启的封锁。遥控器界面显示运行状态、管理页二维码和管理员密码，能一层层浏览网盘与本地文件夹，选中视频交给 VLC、Nova 等默认播放器。",
+    category: "电视 & 大屏",
+    accent: "#2f7cf6",
+    status: "开源",
+    tags: ["Android TV", "OpenList", "网盘"],
+    link: "https://github.com/lfkdsk/openlist-tv",
+    linkText: "GitHub",
+  },
 
   // ── 平台 & 服务 ──────────────────────────────────────────
   {
@@ -445,6 +458,19 @@ window.PRODUCTS = [
     status: "Live",
     tags: ["远程终端", "Cloudflare", "CLI"],
     link: "https://shell.lfkdsk.org/",
+  },
+  {
+    name: "Switchboard Legacy Mac",
+    mono: "Sl",
+    tagline: "Switchboard 的 macOS Catalina 移植版",
+    description:
+      "给还停在 Catalina 的 Intel Mac 用：SwiftUI 菜单栏改写成原生 AppKit，登录项改用 LaunchAgent，内嵌 Node 20 运行时，保留 CLI 热更新和崩溃回滚。CI 逐个检查二进制必须是 x86_64、最低系统 10.15。目前是预发布版，还没在真机上验证过。",
+    category: "平台 & 服务",
+    accent: "#0891b2",
+    status: "开源",
+    tags: ["macOS", "AppKit", "Catalina"],
+    link: "https://github.com/lfkdsk/switchboard-legacy-mac",
+    linkText: "GitHub",
   },
 
   // ── 游戏 & 引擎 ──────────────────────────────────────────
@@ -501,6 +527,32 @@ window.PRODUCTS = [
   },
 
   // ── 开发 & 研究 ──────────────────────────────────────────
+  {
+    name: "Tango",
+    mono: "Tg",
+    tagline: "字节的增强版 Go 发行版",
+    description:
+      "基于 Go 1.26 演进，是官方 Go SDK 的超集，兼容优先，多数增强靠编译选项或运行时开关打开。编译器有面向长期运行服务的 Beast 模式、加强了递归和栈扩容场景的 PGO，以及可选的 LLVM 后端 TangoLLVM；运行时有 bump pointer 分配加移动式回收的 Balanced GC；pprof 能在运行时动态改配置，还能追踪大内存分配。",
+    category: "开发 & 研究",
+    accent: "#007d9c",
+    status: "开源",
+    tags: ["Go", "编译器", "运行时"],
+    link: "https://github.com/bytedance/tango",
+    linkText: "GitHub",
+  },
+  {
+    name: "TangoLLVM",
+    mono: "Tl",
+    tagline: "让 Go 用 LLVM 后端编译的 LLVM 发行版",
+    description:
+      "之前在字节做的项目，现已开源。基于 LLVM 19，给字节的增强版 Go 发行版 Tango 当可选的编译后端：Go 前端把 SSA 降成 LLVM IR，这里按 Go ABIInternal 调用约定生成目标文件，再与 Go 工具链的其余产物合并。补齐了栈增长、写屏障、GC statepoint 等 Go runtime 需要的支持，产物运行时不依赖 LLVM。",
+    category: "开发 & 研究",
+    accent: "#00add8",
+    status: "开源",
+    tags: ["LLVM", "Go", "编译器"],
+    link: "https://github.com/bytedance/tangollvm",
+    linkText: "GitHub",
+  },
   {
     name: "RILO",
     mono: "Ri",
