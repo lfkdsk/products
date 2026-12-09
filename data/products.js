@@ -528,6 +528,19 @@ window.PRODUCTS = [
 
   // ── 开发 & 研究 ──────────────────────────────────────────
   {
+    name: "Tango",
+    mono: "Tg",
+    tagline: "字节的增强版 Go 发行版",
+    description:
+      "基于 Go 1.26 演进，是官方 Go SDK 的超集，兼容优先，多数增强靠编译选项或运行时开关打开。编译器有面向长期运行服务的 Beast 模式、加强了递归和栈扩容场景的 PGO，以及可选的 LLVM 后端 TangoLLVM；运行时有 bump pointer 分配加移动式回收的 Balanced GC；pprof 能在运行时动态改配置，还能追踪大内存分配。",
+    category: "开发 & 研究",
+    accent: "#007d9c",
+    status: "开源",
+    tags: ["Go", "编译器", "运行时"],
+    link: "https://github.com/bytedance/tango",
+    linkText: "GitHub",
+  },
+  {
     name: "TangoLLVM",
     mono: "Tl",
     tagline: "让 Go 用 LLVM 后端编译的 LLVM 发行版",
