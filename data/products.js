@@ -58,6 +58,18 @@ window.PRODUCTS = [
     link: "https://picg.lfkdsk.org/",
   },
   {
+    name: "Calotype",
+    mono: "Ct",
+    tagline: "先存原片，再显影的 iPhone 相机",
+    description:
+      "用 iPhone 拍 RAW（ProRAW 或 Bayer RAW），再在手机上显影成颜色自然、过渡柔和的照片 —— 是显影，不是滤镜。ISO、快门、对焦、白平衡全手动；按下快门就能接着拍，显影在后台排队，失败时原片保留可重新显影。不联网、无账号、无统计。名字取自 1841 年先得负片、再印正片的卡罗式摄影法。已在 App Store 上架。",
+    category: "影像 & 创作",
+    accent: "#b45309",
+    status: "Live",
+    tags: ["iOS", "RAW", "相机", "App Store"],
+    link: "https://calotype.lfkdsk.org/",
+  },
+  {
     name: "PictorG",
     mono: "P",
     tagline: "Pictor 的原生 macOS 客户端",
@@ -157,18 +169,6 @@ window.PRODUCTS = [
     tags: ["Agent Skill", "Claude Code", "图像识别"],
     link: "https://github.com/lfkdsk/gallery-analysis-skill",
     linkText: "GitHub",
-  },
-  {
-    name: "Calotype",
-    mono: "Ct",
-    tagline: "先存原片，再显影的 iPhone 相机",
-    description:
-      "按下快门先把 Apple ProRAW 原片完整存进 App，再在后台排队显影成 HEIF / JPEG 存入相册 —— 快门不等显影，原片留底随时可重新显影。名字取自 1841 年先得负片、再印正片的卡罗式摄影法。TestFlight 公测中。",
-    category: "影像 & 创作",
-    accent: "#b45309",
-    status: "Beta",
-    tags: ["iOS", "ProRAW", "相机"],
-    link: "https://calotype.lfkdsk.org/",
   },
 
   // ── 生活 & 工具 ──────────────────────────────────────────
