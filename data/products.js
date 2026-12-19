@@ -485,6 +485,19 @@ window.PRODUCTS = [
     link: "https://github.com/lfkdsk/115-muse-worker",
     linkText: "GitHub",
   },
+  {
+    name: "Zlib Muse MCP",
+    mono: "Zm",
+    tagline: "把电子书检索 CLI 接成远程 MCP",
+    description:
+      "用 Cloudflare Workers 加单实例 Container，把 heartleo/zlib 的本地 stdio 服务变成 Muse 等远程 MCP 客户端能用的接口：搜书、按关键词浏览中文书，对有权获取的书申请短期直链交给客户端自取，或下载到容器后分块取 Base64。单用户，Bearer 认证，与上游平台无隶属关系。",
+    category: "平台 & 服务",
+    accent: "#9a3412",
+    status: "开源",
+    tags: ["MCP", "Cloudflare Containers", "电子书"],
+    link: "https://github.com/lfkdsk/zlib-muse-mcp",
+    linkText: "GitHub",
+  },
 
   // ── 游戏 & 引擎 ──────────────────────────────────────────
   {
